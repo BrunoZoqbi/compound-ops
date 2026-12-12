@@ -228,4 +228,4 @@ mechanism. No service, no index.
 No vector database, no GraphRAG, no knowledge graph, no embedding pipeline, no
 automatic conflict resolution between experiences, no experience ranking
 quality metrics beyond the rule score. If the loop proves valuable, those are
-V0.2+ questions.
+questions for a future release.
